@@ -4,19 +4,17 @@
     <meta charset="utf-8" />
     <meta
       name="description"
-      content="Muhammed Pektas's personal webpage. I'm a Computer Vision Researcher at Syntonym.
-                I do research about diverse topics such as GANs, Face Detection, Recognition 
-                and Tracking, Model Compression etc."
+      content="Muhammed Pektaş's personal webpage. PhD student at Izmir Bakırçay University and ML Engineering Team Lead at HubX, working on Computer Vision, Generative Modelling and Efficient Deep Learning."
     />
 
     <meta
       name="keywords"
-      content="GANs, Face, Detection, Recognition 
-    ,Tracking, Compression"
+      content="Computer Vision, Generative Modelling, Efficient Deep Learning, Diffusion Models, GANs, Machine Learning"
     />
     <meta name="robots" content="all" />
-    <meta name="author" content="Muhammed Pektas" />
+    <meta name="author" content="Muhammed Pektaş" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ffffff" />
     <meta
       name="google-site-verification"
       content="3Fj-6Uj43qpkVejGlOGsHOsMzTJeXjDRUgqUmuZoTPY"
@@ -31,13 +29,19 @@
       integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T"
       crossorigin="anonymous"
     />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="css/site.css" />
 
     <!-- Google tag (gtag.js) -->
     <script
       async
       src="https://www.googletagmanager.com/gtag/js?id=G-LLQPPZPL2G"
     ></script>
-    <script src="https://code.jquery.com/jquery-1.10.2.js"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag() {
@@ -50,254 +54,322 @@
   </head>
 
   <body>
-    <nav
-      class="navbar navbar-expand-sm bg-body-tertiary navbar-dark bg-primary"
-    >
-      <div class="container-fluid">
-        <div class="collapse navbar-collapse" id="navbarNav">
-          <ul class="navbar-nav">
-            <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="index.html"
-                >Home</a
-              >
-            </li>
-            <!-- <li class="nav-item">
-                <a class="nav-link active" href="blogs.html">Blogs</a>
-              </li> -->
-            <li class="nav-item">
-              <a class="nav-link active" href="publications.html"
-                >Publications</a
-              >
-            </li>
-          </ul>
-        </div>
+    <nav class="site-nav">
+      <div class="container">
+        <a class="brand" href="index.html">Muhammed Pektaş</a>
+        <ul class="links">
+          <li><a class="active" aria-current="page" href="index.html">Home</a></li>
+          <!-- <li><a href="blogs.html">Blogs</a></li> -->
+          <li><a href="publications.html">Publications</a></li>
+        </ul>
       </div>
     </nav>
-    <div class="container mt-4">
+
+    <main class="container">
       <!-- INTRODUCTION -->
-      <h2>Muhammed Pektaş</h2>
-      <div class="row">
-        <div
-          class="col-lg-3 col-md-4 order-0 order-xs-0 order-sm-0 order-md-1 order-lg-1"
-        >
-          <img
-            width="250px"
-            src="res/new_me.jpg"
-            alt="Muhammed Pektas"
-            style="border: 3px dashed #555"
-          />
-        </div>
-        <div
-          class="col-lg-9 col-md-8 order-1 order-xs-1 order-sm-1 order-md-0 order-lg-0"
-        >
-          <p class="lead">
-            I'm a PhD student at
-            <a href="https://bilgisayar.bakircay.edu.tr/" target="_blank"
-              >University of Bakircay</a
-            >
-            Computer Engineering department under the supervision of
-            <a
-              target="_blank"
-              href="https://scholar.google.com/citations?user=pmW5GrsAAAAJ&hl=tr"
-              >Dr. Murat Uçar</a
-            >. In addition, I'm working as ML Engineering Team Lead at
-            <a href="https://hubx.co/" target="_blank">HubX</a> now. We are
-            building and growing highly-scalable mobile apps that reached over
-            100 million users across 160 countries here. I am focusing on
-            customer specific content creation and related computer vision tasks
-            such as image animation, restoration, enhancing, inpainting,
-            text-to-image and image-to-image generation etc. I do research and
-            development about both the generative and descriptive modeling tasks
-            that are related to computer vision and machine learning to improve
-            the quality and efficiency of the app. Also, I prepare the ml models
-            for production and serving them. In addition, I have a Computer
-            Engineering BSc. and MSc. degree. My BSc. degree from
-            <a
-              target="_blank"
-              href="https://www.ktun.edu.tr/tr/Birim/Hakkimizda/?brm=7mL9IUtl9lsvYJ1yQpEWVw=="
-            >
-              Konya Technical University</a
-            >
-            advised by
-            <a
-              target="_blank"
-              href="https://scholar.google.com.tr/citations?user=wKdHsP0AAAAJ&hl"
-            >
-              Prof. Erkan Ülker</a
-            >
-            and MSc. degree from
-            <a target="_blank" href="https://bilmuh.ege.edu.tr/">
-              University of Ege</a
-            >
-            advised by
-            <a
-              target="_blank"
-              href="https://scholar.google.com.tr/citations?user=1asX74QAAAAJ&hl"
-            >
-              Prof. Aybars Uğur</a
-            >.
+      <section class="hero">
+        <div class="row align-items-center">
+          <div class="col-md-4 order-md-1 text-center mb-4 mb-md-0">
+            <img
+              class="profile-photo"
+              src="res/new_me.jpg"
+              alt="Muhammed Pektaş"
+            />
+          </div>
+          <div class="col-md-8 order-md-0">
+            <h1>Muhammed Pektaş</h1>
+            <p class="role">ML Engineering Team Lead at HubX · PhD Student</p>
 
-            <br /><br />
+            <div class="tags">
+              <span class="tag">Computer Vision</span>
+              <span class="tag">Generative Modelling</span>
+              <span class="tag">Efficient Deep Learning</span>
+              <span class="tag">AI Agents</span>
+            </div>
 
-            Nowadays, my main research areas are Computer Vision, Generative
-            Modelling, and Efficient Deep Learning.
-            <center>
+            <p class="lead">
+              I'm a PhD student at
+              <a href="https://bilgisayar.bakircay.edu.tr/" target="_blank"
+                >Izmir Bakırçay University</a
+              >
+              and an ML Engineering Team Lead at
+              <a href="https://hubx.co/" target="_blank">HubX</a>.
+            </p>
+
+            <div class="mt-3">
+              <a href="mailto:mhmdpkts@gmail.com" class="btn-link-pill primary"
+                >Email</a
+              >
               <a
                 href="https://github.com/m-pektas"
                 target="_blank"
-                class="btn btn-dark"
-                >Github</a
+                class="btn-link-pill"
+                >GitHub</a
               >
               <a
                 href="https://www.linkedin.com/in/mhmdpkts/"
                 target="_blank"
-                class="btn btn-primary"
-                >Linkedin</a
+                class="btn-link-pill"
+                >LinkedIn</a
               >
               <a
                 href="https://scholar.google.com.tr/citations?user=-WIt0gwAAAAJ&hl=en"
                 target="_blank"
-                class="btn btn-success"
+                class="btn-link-pill"
                 >Google Scholar</a
               >
-              <!-- <a href="https://www.semanticscholar.org/author/Anthony-Chen/52151521" target="_blank" class="btn btn-outline-info">Semantic Scholar</a>  -->
               <a
                 href="https://twitter.com/mhmdpkts"
                 target="_blank"
-                class="btn btn-info"
+                class="btn-link-pill"
                 >Twitter</a
               >
-              <!-- <a href="email.html" target="_blank" class="btn btn-outline-info">Email</a> -->
-
-              <!-- <a href="CV.pdf" target="_blank" class="btn btn-outline-info">CV</a> -->
-            </center>
-          </p>
+              <!-- <a href="CV.pdf" target="_blank" class="btn-link-pill">CV</a> -->
+            </div>
+          </div>
         </div>
-      </div>
-      <div class="row" style="margin-top: 20px;">
-        <h2 style="text-align: center">Highlights and News</h2>
-        <ul style="margin-top: 10px;">
+      </section>
+
+      <!-- ABOUT -->
+      <section class="mt-5">
+        <h2 class="section-title">About</h2>
+        <p>
+          At <a href="https://hubx.co/" target="_blank">HubX</a>, we build
+          highly-scalable mobile apps and games that have reached over 600
+          million users across 190 countries. I lead an ML
+          engineering team of 3–5 engineers, shipping custom and pre-trained
+          AI inference and training pipelines to production with high
+          reliability, availability and scalability. We design, build and
+          monitor production-grade ML systems across text, audio, image and
+          video, including image and audio generation, multi-agent LLM
+          platforms, personalized feeds and semantic caching. Before leading
+          the team, I worked as a Senior ML Engineer at HubX (2023–2026).
+        </p>
+        <p>
+          Previously, I was a Founding Research Engineer at
+          <a href="https://syntonym.com/" target="_blank">Syntonym</a>
+          (2019–2023), where we developed real-time facial anonymization
+          technology that replaces faces in images and videos with synthetic
+          ones. I worked on GANs, image-to-image translation, face detection
+          and recognition, knowledge distillation and model compression, and
+          on deploying efficient models to edge and on-prem environments.
+        </p>
+      </section>
+
+      <!-- EDUCATION -->
+      <section class="mt-5">
+        <h2 class="section-title">Education</h2>
+        <div class="edu-item">
+          <div class="edu-head">
+            <h3>PhD, Computer Engineering</h3>
+            <span class="edu-years">2022 – Present</span>
+          </div>
+          <div class="edu-school">
+            <a href="https://bilgisayar.bakircay.edu.tr/" target="_blank"
+              >Izmir Bakırçay University</a
+            >
+          </div>
+          <div class="edu-detail">
+            Adviser:
+            <a
+              target="_blank"
+              href="https://scholar.google.com/citations?user=pmW5GrsAAAAJ&hl=tr"
+              >Dr. Murat Uçar</a
+            >
+          </div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-head">
+            <h3>MSc., Computer Engineering</h3>
+            <span class="edu-years">2019 – 2022</span>
+          </div>
+          <div class="edu-school">
+            <a target="_blank" href="https://bilmuh.ege.edu.tr/"
+              >Ege University</a
+            >
+          </div>
+          <div class="edu-detail">
+            Adviser:
+            <a
+              target="_blank"
+              href="https://scholar.google.com.tr/citations?user=1asX74QAAAAJ&hl"
+              >Prof. Aybars Uğur</a
+            ><br />
+            Thesis:
+            <a href="https://arxiv.org/abs/2209.12875" target="_blank"
+              >Realistic Hair Synthesis with Generative Adversarial Networks</a
+            >
+          </div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-head">
+            <h3>BSc., Computer Engineering</h3>
+            <span class="edu-years">2014 – 2019</span>
+          </div>
+          <div class="edu-school">
+            <a
+              target="_blank"
+              href="https://www.ktun.edu.tr/tr/Birim/Hakkimizda/?brm=7mL9IUtl9lsvYJ1yQpEWVw=="
+              >Konya Technical University</a
+            >
+          </div>
+          <div class="edu-detail">
+            Adviser:
+            <a
+              target="_blank"
+              href="https://scholar.google.com.tr/citations?user=wKdHsP0AAAAJ&hl"
+              >Prof. Erkan Ülker</a
+            ><br />
+            Thesis: A Novel Classification Algorithm based on Semi-Democratic
+            Rules: SDRClassification
+          </div>
+        </div>
+      </section>
+
+      <!-- NEWS -->
+      <section class="mt-5">
+        <h2 class="section-title">Highlights and News</h2>
+        <ul class="timeline">
           <li>
-            <b>February 2026 </b>
-            - I’ve been promoted to ML Engineering Team Lead at Hubx.
+            <span class="date">February 2026</span>
+            I've been promoted to ML Engineering Team Lead at
+            <a href="https://hubx.co/" target="_blank">HubX</a>.
           </li>
-           <li>
-            <b>December 2025 </b>
-            - We shared
+          <li>
+            <span class="date">December 2025</span>
+            I gave a speech titled "From Modeling to Scale: ML Engineering for
+            Personalized Image Generation" at
             <a
-              href="https://cloud.google.com/customers/hubx?hl=en#how-hubx-cut-ai-model-load-time-with-hyperdisk-ml-by-30x"
-              > a case study</a> about Hyperdisk ML with Google.
-           <li>
-            <b>December 2025 </b>
-            - I gave a speech titled "From Modeling to Scale: ML Engineering for Personalized Image Generation" at
-            <a
-              href="https://www.linkedin.com/posts/gdgizmir_googledevelopers-devfest-devfest2025-activity-7386431081400385536-Nht6?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAABd6Vn0Bx1bIJ5roYWleaEerviujFzdK4PI"
-              >Google Developer Group Devfest Izmir 2025</a
+              href="https://www.linkedin.com/posts/gdgizmir_googledevelopers-devfest-devfest2025-activity-7386431081400385536-Nht6"
+              target="_blank"
+              >Google Developer Group DevFest Izmir 2025</a
             >.
           </li>
           <li>
-            <b>March 2023 </b>
-            - I shared
-            <a
-              href="https://github.com/m-pektas/IdentitySimilarity"
-              target="_blank"
-              >IdentitySimilarity (idsim)</a
+            <span class="date">October 2025</span>
+            Google Cloud published
+            <a href="https://cloud.google.com/customers/hubx?hl=en" target="_blank"
+              >our case study</a
             >
-            pypi package in Github .
+            on how we cut AI model load time by 30x at HubX with Hyperdisk ML.
           </li>
-
           <li>
-            <b>December 2023 </b>
-            - I gave a speech titled "Diffusion Models : The new favorite method
+            <span class="date">December 2023</span>
+            I gave a speech titled "Diffusion Models: The new favorite method
             in Generative AI" at
             <a
               href="https://www.linkedin.com/posts/gdgizmir_devfest23izmir-googledevelopers-izmir-activity-7133489320048361472-8GI9?utm_source=share&utm_medium=member_desktop"
               target="_blank"
-              >Google Developer Group Devfest Izmir 2023</a
+              >Google Developer Group DevFest Izmir 2023</a
             >.
           </li>
           <li>
-            <b>October 2023 </b>
-            - "Performance Analysis of Efficient Deep Learning Models for
+            <span class="date">October 2023</span>
+            "Performance Analysis of Efficient Deep Learning Models for
             Multi-Label Classification of Fundus Image" is published at
             <a href="https://dergipark.org.tr/tr/pub/aita" target="_blank"
               >AITA</a
             >.
           </li>
           <li>
-            <b>August 2023 </b>
-            - I shared
-            <a href="https://github.com/m-pektas/pysimpler" target="_blank"
-              >pysimpler</a
-            >
-            pypi package in Github.
+            <span class="date">September 2023</span>
+            I gave a one-day training titled "Generative AI Methods and
+            Applications in Computer Vision" at BMO Izmir.
           </li>
           <li>
-            <b>January 2023 </b>
-            - I started to work as Senior Machine Learning Engineer at
+            <span class="date">January 2023</span>
+            I started to work as a Senior Machine Learning Engineer at
             <a href="https://hubx.co/" target="_blank">HubX</a>.
           </li>
           <li>
-            <b>October 2022 </b>
-            - I shared
+            <span class="date">October 2022</span>
+            I shared the
             <a target="_blank" href="https://github.com/m-pektas/BFAS">BFAS</a>
-            pypi package in Github.
+            pypi package on GitHub.
           </li>
           <li>
-            <b>September 2022 </b>
-            - I started to PhD at
-            <a target="_blank" href=" https://bilmuh.ege.edu.tr/"
-              >Univesity of Bakircay</a
-            >
-            Computer Engineering Department.
+            <span class="date">October 2022</span>
+            I started my PhD in Computer Engineering at
+            <a target="_blank" href="https://bilgisayar.bakircay.edu.tr/"
+              >Izmir Bakırçay University</a>.
           </li>
           <li>
-            <b>January 2022 </b>
-            - I graduated MSc from
-            <a target="_blank" href=" https://bilmuh.ege.edu.tr/"
-              >Univesity of Ege</a
-            >
-            Computer Engineering Department.
+            <span class="date">October 2022</span>
+            I gave a speech titled "Generative Adversarial Networks and
+            Applications" at the Artificial Intelligence Student Society of
+            Izmir Bakırçay University.
           </li>
           <li>
-            <b>November 2019 </b>
-            - I started to work as Computer Vision Researcher at
+            <span class="date">May 2022</span>
+            With the Syntonym team, we filed the international patent
+            application
             <a
-              href="https://syntonym.com/#:~:text=Syntonym%20gives%20privacy%20protection%20for,OEMs%20and%20Tier%2D1%20companies."
+              href="https://patentscope.wipo.int/search/en/detail.jsf?docId=WO2023234882"
               target="_blank"
-              >Syntonym</a
-            >.
+              >"System and method for lossless synthetic anonymization of the
+              visual data"</a
+            >
+            (WO2023234882).
           </li>
           <li>
-            <b>September 2019 </b>
-            - I started to MSc. in Computer Engineering Department at
-            <a target="_blank" href=" https://bilmuh.ege.edu.tr/"
-              >Univesity of Ege</a
-            >.
+            <span class="date">January 2022</span>
+            I graduated with an MSc. in Computer Engineering from
+            <a target="_blank" href="https://bilmuh.ege.edu.tr/"
+              >Ege University</a>.
           </li>
           <li>
-            <b>June 2019 </b>
-            - I graduated BSc from
+            <span class="date">2021</span>
+            With the
+            <a href="https://syntonym.com/" target="_blank">Syntonym</a> team,
+            we became the champion of the ITU Big Bang Grand Challenge.
+          </li>
+          <li>
+            <span class="date">November 2019</span>
+            I joined
+            <a href="https://syntonym.com/" target="_blank">Syntonym</a>
+            as a Founding Research Engineer.
+          </li>
+          <li>
+            <span class="date">September 2019</span>
+            I started my MSc. in Computer Engineering at
+            <a target="_blank" href="https://bilmuh.ege.edu.tr/"
+              >Ege University</a>.
+          </li>
+          <li>
+            <span class="date">June 2019</span>
+            I graduated with a BSc. from
             <a
               target="_blank"
               href="https://www.ktun.edu.tr/tr/Birim/Hakkimizda/?brm=7mL9IUtl9lsvYJ1yQpEWVw=="
-            >
-              Konya Tecnical University</a
+              >Konya Technical University</a
             >
             as a Computer Engineer.
           </li>
-
           <li>
-            <b>Januery 2014 </b> - I start to study Computer Engineering at
+            <span class="date">June 2018</span>
+            I did an Application Engineer internship at IBTech (Customer &amp;
+            CRM department).
+          </li>
+          <li>
+            <span class="date">July 2017</span>
+            I did an internship at Microsoft Turkey, building a web application
+            with a LUIS.ai chatbot and ASP.NET MVC.
+          </li>
+          <li>
+            <span class="date">January 2014</span>
+            I started to study Computer Engineering at
             <a
               target="_blank"
               href="https://www.ktun.edu.tr/tr/Birim/Hakkimizda/?brm=7mL9IUtl9lsvYJ1yQpEWVw=="
-            >
-              Konya Tecnical University</a
+              >Konya Technical University</a
             >.
           </li>
         </ul>
-      </div>
-    </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">© Muhammed Pektaş</div>
+    </footer>
   </body>
 </html>
