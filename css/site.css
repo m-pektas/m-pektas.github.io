@@ -342,3 +342,61 @@ main {
   margin-top: 0.35rem;
 }
 
+
+/* ---------- Selected publications (home) ---------- */
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  margin-bottom: 1.25rem;
+}
+.section-head .section-title {
+  margin-bottom: 0;
+}
+.see-all {
+  font-size: 0.92rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.pub-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.pub-list li {
+  padding: 0.9rem 1.25rem;
+  border-bottom: 1px solid var(--border);
+}
+.pub-list li:last-child {
+  border-bottom: 0;
+}
+.pub-list li > a {
+  color: #111827;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.pub-list li > a:hover {
+  color: var(--accent);
+}
+.pub-list .meta {
+  color: var(--muted);
+  font-size: 0.88rem;
+  margin-top: 0.3rem;
+}
+.pub-list .meta b {
+  color: var(--text);
+  font-weight: 600;
+}
+.pub-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-top: 0.35rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
